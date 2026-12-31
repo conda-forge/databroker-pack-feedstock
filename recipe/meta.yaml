@@ -23,7 +23,7 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - databroker >=1.0.5
+    - databroker >=1.0.5,<1.999
     - event-model
     - intake >=0.6.0
     - suitcase-jsonl
